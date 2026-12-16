@@ -4,6 +4,23 @@ Sky Eyes is a responsive, accessible landing page for a fictional nonprofit that
 
 > **Note:** Sky Eyes is a fictional organization made for this portfolio. No real registrations or payments are processed.
 
+## Screenshots
+
+![Desktop banner: a light sky over a sea of leafless trees with one soaring osprey, beside the headline and the sign-up and donate buttons, followed by the mission section with impact numbers](assets/screenshots/desktop-hero.jpg)
+
+<table>
+  <tr>
+    <td width="32%" valign="top">
+      <img src="assets/screenshots/mobile-raptors.jpg" alt="Phone layout: collapsed menu and raptor cards with photos, photo credits, silhouette badges and labeled facts" />
+      <p align="center"><em>Phone layout: raptor cards with credited photos</em></p>
+    </td>
+    <td width="68%" valign="top">
+      <img src="assets/screenshots/desktop-tours-conservation.jpg" alt="Desktop tour cards with date badges, tags, spots-left bars and a sold-out state, followed by the conservation programs and donation banner" />
+      <p align="center"><em>Tour cards with live spot counts, then the conservation programs</em></p>
+    </td>
+  </tr>
+</table>
+
 ## Highlights
 
 - **Two main calls to action that work:** a tour **sign-up** form and a **donation** form, both in pop-up windows built on the native `<dialog>` element, with form validation.
@@ -61,7 +78,9 @@ Sky_Eyes/
 ├── index.html        # Page markup, SVG symbol library, sign-up and donation pop-ups
 ├── styles.css        # Color tokens, layout, components, breakpoints, reduced-motion rules
 ├── script.js         # Data, rendering, filters, forms, validation, counters
-└── assets/web/       # Resized WebP photos (Unsplash License)
+└── assets/
+    ├── web/          # Resized WebP photos (Unsplash License)
+    └── screenshots/  # README screenshots
 ```
 
 ## Run it locally
