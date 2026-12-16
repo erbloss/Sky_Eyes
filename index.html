@@ -166,14 +166,42 @@
         <p class="eyebrow dark">Upcoming tours</p>
         <h2 id="tours-title">Get out there with us</h2>
         <p class="section-intro">Groups are capped at 12 guests. Binoculars are provided, and every ticket funds field work.</p>
-        <div class="filters" role="group" aria-label="Filter tours">
-          <button class="chip active" data-filter="all">All</button>
-          <button class="chip" data-filter="osprey">Osprey</button>
-          <button class="chip" data-filter="peregrine">Peregrine</button>
-          <button class="chip" data-filter="migration">Migration</button>
-          <button class="chip" data-filter="family">Family-friendly</button>
+        <div class="filters" role="group" aria-label="Filter tours by category. Colors match the dots on the calendar.">
+          <button class="chip active" data-filter="all" aria-pressed="true">All tours</button>
+          <button class="chip" data-filter="osprey" aria-pressed="false"><i class="dot cat-osprey" aria-hidden="true"></i>Osprey</button>
+          <button class="chip" data-filter="peregrine" aria-pressed="false"><i class="dot cat-peregrine" aria-hidden="true"></i>Peregrine</button>
+          <button class="chip" data-filter="migration" aria-pressed="false"><i class="dot cat-migration" aria-hidden="true"></i>Migration</button>
+          <button class="chip" data-filter="family" aria-pressed="false"><i class="dot cat-family" aria-hidden="true"></i>Family-friendly</button>
         </div>
-        <div class="tour-grid" id="tour-grid" aria-live="polite"><!-- rendered by script.js --></div>
+        <div class="tour-planner">
+          <div class="calendar">
+            <div class="cal-head">
+              <button class="cal-nav" id="cal-prev" aria-label="Previous month">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+              </button>
+              <h3 id="cal-title" aria-live="polite"></h3>
+              <button class="cal-nav" id="cal-next" aria-label="Next month">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+              </button>
+            </div>
+            <table class="cal-grid" aria-labelledby="cal-title">
+              <thead>
+                <tr>
+                  <th scope="col"><abbr title="Sunday">Sun</abbr></th>
+                  <th scope="col"><abbr title="Monday">Mon</abbr></th>
+                  <th scope="col"><abbr title="Tuesday">Tue</abbr></th>
+                  <th scope="col"><abbr title="Wednesday">Wed</abbr></th>
+                  <th scope="col"><abbr title="Thursday">Thu</abbr></th>
+                  <th scope="col"><abbr title="Friday">Fri</abbr></th>
+                  <th scope="col"><abbr title="Saturday">Sat</abbr></th>
+                </tr>
+              </thead>
+              <tbody id="cal-body"><!-- rendered by script.js --></tbody>
+            </table>
+            <p class="cal-hint small muted">Select a highlighted day to see its tour.</p>
+          </div>
+          <div class="tour-detail" id="tour-detail" aria-live="polite"><!-- rendered by script.js --></div>
+        </div>
       </div>
     </section>
 
