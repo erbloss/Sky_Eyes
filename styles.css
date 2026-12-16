@@ -1,12 +1,12 @@
 :root {
   /* Palette */
-  --blue: #4b94c5;
+  --blue: #2a82bc;
   --cream: #FFF6E9;
-  --sky: #BBE2EC;
+  --sky: #87c0e3;
   --green: #0D9276;
   /* Roles (darker green / blue shades derived for readable text contrast) */
   --ink: var(--brown);
-  --deep: #386681;
+  --deep: #0f2639;
   --brown: rgb(53, 42, 32);
   --teal: var(--green);
   --sand: var(--sky);
@@ -174,14 +174,14 @@ select:focus-visible {
 }
 
 .btn-ghost {
-  background: rgba(255, 246, 233, .55);
-  color: var(--ink);
-  border-color: var(--ink);
+  background: rgba(255, 255, 255, .08);
+  color: #fff;
+  border-color: rgba(255, 255, 255, .85);
   backdrop-filter: blur(4px);
 }
 
 .btn-ghost:hover {
-  background: var(--cream);
+  background: rgba(255, 255, 255, .2);
 }
 
 .btn[disabled] {
@@ -277,7 +277,8 @@ select:focus-visible {
   min-height: min(88vh, 760px);
   display: flex;
   align-items: center;
-  color: var(--ink);
+  color: #fff;
+  background: #0E2436;
   overflow: hidden;
 }
 
@@ -297,6 +298,15 @@ select:focus-visible {
 .hero h1 {
   font-size: clamp(2.3rem, 5.5vw, 4.2rem);
   max-width: 16ch;
+  text-shadow: 0 2px 24px rgba(10, 26, 39, .5);
+}
+
+.hero .eyebrow {
+  color: var(--sky);
+}
+
+.hero .lead {
+  color: rgba(255, 255, 255, .9);
 }
 
 .lead {
@@ -327,12 +337,20 @@ select:focus-visible {
 
 .hero-bird {
   position: absolute;
-  top: 24%;
-  right: 12%;
-  width: clamp(110px, 16vw, 240px);
+  top: 14%;
+  right: 16%;
+  width: clamp(80px, 9vw, 150px);
   height: auto;
-  fill: #7E9EAA;
+  fill: #0E2436;
   animation: glide 9s ease-in-out infinite;
+}
+
+.hero-watcher {
+  position: absolute;
+  bottom: 0;
+  right: 4%;
+  width: clamp(160px, 21vw, 320px);
+  height: auto;
 }
 
 @keyframes glide {
@@ -1051,6 +1069,11 @@ input[aria-invalid="true"] {
   .hero-bird {
     top: 3%;
     right: 6%;
+  }
+
+  .hero-watcher {
+    right: 0;
+    width: 130px;
   }
 }
 
